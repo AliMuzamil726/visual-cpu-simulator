@@ -1,5 +1,7 @@
 # Visual CPU — Live Data Flow Simulator
 
+**Developed by Ammar Hassan — Frontend + Backend**
+
 A world-class educational web app that shows students how a CPU actually
 works inside — in real time. Click **Next Step** and watch data packets
 travel on the buses: Register → ALU → Cache → RAM.

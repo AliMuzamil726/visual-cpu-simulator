@@ -1169,7 +1169,7 @@ ${rows}
             <span>Cache Misses: <b className="text-red-600">{state?.cache_misses ?? 0}</b></span>
             <span>Stalls: <b className="text-red-600">{state?.stalls ?? 0}</b></span>
             <span>Retired: <b className="text-blue-800">{stats.instructions_retired ?? state?.instructions_executed ?? 0}</b></span>
-            <span className="ml-auto text-slate-500">Visual CPU - Computer Architecture Project</span>
+            <span className="ml-auto text-slate-500">Developed by Ammar Hassan - Frontend + Backend</span>
           </div>
         </footer>
       </div>
