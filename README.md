@@ -1,5 +1,24 @@
 # Visual CPU — Live Data Flow Simulator
 
+[![CI](https://github.com/AliMuzamil726/visual-cpu-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/AliMuzamil726/visual-cpu-simulator/actions/workflows/ci.yml)
+
+## Architecture
+
+```mermaid
+flowchart LR
+    UI[React + Vite UI<br/>Dashboard / CPU / Registers / Cache / RAM views] -->|POST /api/execute-step<br/>state + program| API[FastAPI backend<br/>backend/main.py]
+    API --> CU[Control Unit<br/>PC, IR, MAR, MDR, signals]
+    CU --> ALU[ALU + flags]
+    CU --> REG[8 x 16-bit registers]
+    CU --> CACHE[L1 cache<br/>4 lines, direct-mapped]
+    CACHE -->|miss: +4 cycles| RAM[RAM<br/>16 words]
+    API -->|next state + explanation<br/>+ animation path| UI
+```
+
+The frontend never computes CPU results itself: it sends the current state
+and program, the Python backend executes exactly one instruction, and the UI
+animates the returned data path (`from -> to` with the value).
+
 **Developed by Ammar Hassan — Frontend + Backend**
 
 A world-class educational web app that shows students how a CPU actually
