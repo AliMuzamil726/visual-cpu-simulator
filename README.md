@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/AliMuzamil726/visual-cpu-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/AliMuzamil726/visual-cpu-simulator/actions/workflows/ci.yml)
 
+**Live demo:** <https://alimuzamil726.github.io/visual-cpu-simulator/> — runs in the browser; for the full FastAPI-backed version use the Quick Start below.
+
 ## Architecture
 
 ```mermaid
@@ -205,3 +207,4 @@ visual-cpu/
 - Orthogonal data/address bus traces with solder pads and glowing animated
   packets; hovering the board applies a shallow 3D tilt while keeping all
   labels readable for presentation.
+
