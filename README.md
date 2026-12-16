@@ -4,6 +4,22 @@
 
 **Live demo:** <https://alimuzamil726.github.io/visual-cpu-simulator/> — runs in the browser; for the full FastAPI-backed version use the Quick Start below.
 
+## Demo & proof
+
+- **Try it now:** open the [live demo](https://alimuzamil726.github.io/visual-cpu-simulator/)
+  and click **Next Step** — the preloaded program (`MOV R1, 10` …) executes
+  one instruction at a time: registers, PC/IR, pipeline stages, L1 cache
+  hit/miss, RAM and CPI all update, with a plain-English explanation of
+  each step. Built-in examples (Addition, Fibonacci, Bubble Sort, Pipeline
+  Hazard, Cache Hit/Miss) load from the Examples panel.
+- **Hosted vs local, honestly:** the GitHub Pages demo is the browser build,
+  so it works with no install. The full version — React frontend calling the
+  Python/FastAPI backend (`POST /api/execute-step`, one real instruction per
+  call) — runs locally via `START_VISUAL_CPU.bat` (Quick Start below); the
+  backend is not hosted.
+- **Verified by CI:** the badge above runs on pushes to `main` — frontend build
+  plus a FastAPI health/reset smoke test (see `.github/workflows/ci.yml`).
+
 ## Architecture
 
 ```mermaid
